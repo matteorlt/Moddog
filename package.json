@@ -19,7 +19,7 @@
     "firefox": "web-ext run --source-dir dist-firefox --start-url https://github.com/A5b84/held-item-info"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.14.0",
+    "@anthropic-ai/sdk": "^1.17.0",
     "fflate": "^0.8.3"
   },
   "devDependencies": {
