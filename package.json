@@ -23,11 +23,11 @@
     "fflate": "^0.8.3"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.9",
-    "@types/chrome": "^0.3.8",
+    "@biomejs/biome": "^2.6.10",
+    "@types/chrome": "^0.3.10",
     "esbuild": "^0.28.2",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2",
-    "web-ext": "^10.8.0"
+    "web-ext": "^10.9.0"
   }
 }
